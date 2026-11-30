@@ -293,7 +293,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       name: 'Bond Management (DCP)',
       category: 'Police Record Management',
       badge: 'Featured',
-      description: 'Enterprise financial bond administration platform for tracking bond portfolios, settlement schedules, and regulatory compliance.',
+      description: 'A case management platform that helps staff register cases, schedule hearings, track notices and warrants, and record final orders.',
       role: 'Frontend Developer',
       contributions: [
         'Implemented enterprise data grids, complex filtering modules, and verification views.',
