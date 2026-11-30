@@ -894,7 +894,7 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  aspect-ratio: 4 / 4.8;
+  aspect-ratio: 4 / 4.6;
   overflow: hidden;
   background: var(--sec-card);
   border: 1px solid var(--sec-rule);
@@ -1310,41 +1310,37 @@
 
 .featured-image-box {
   width: 100%;
-  min-height: 320px;
-  max-height: 500px;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-bottom: 1px solid var(--sec-rule);
-  background: #0f0f0e;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
+  background: var(--sec-card);
+  padding: 0;
+  display: block;
 }
 
 @media (min-width: 900px) {
   .featured-image-box {
     border-bottom: none;
     border-right: 1px solid var(--sec-rule);
+    aspect-ratio: auto;
+    height: 100%;
+    min-height: 380px;
   }
 }
 
 .featured-preview-img {
-  max-width: 100%;
-  max-height: 440px;
-  width: auto;
-  height: auto;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   object-position: center;
-  border-radius: 12px;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
   display: block;
   will-change: transform;
   transition: transform 0.5s var(--ez), filter 0.5s var(--ez);
 }
 
 .featured-project-card:hover .featured-preview-img {
-  transform: scale(1.02);
-  filter: contrast(1.04) brightness(1.03);
+  transform: scale(1.03);
+  filter: contrast(1.03) brightness(1.02);
 }
 
 .featured-card-body {
@@ -1502,33 +1498,26 @@
 .project-card-image-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9.5;
+  aspect-ratio: 16 / 8.8;
   overflow: hidden;
   border-bottom: 1px solid var(--sec-rule);
-  background: #0f0f0e;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px 12px;
+  background: var(--sec-card);
+  padding: 0;
 }
 
 .project-preview-img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-  border-radius: 5px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
   display: block;
   will-change: transform;
   transition: transform 0.5s var(--ez), filter 0.5s var(--ez);
 }
 
 .project-card:hover .project-preview-img {
-  transform: scale(1.02);
-  filter: contrast(1.04) brightness(1.03);
+  transform: scale(1.03);
+  filter: contrast(1.03) brightness(1.02);
 }
 
 .project-image-badge-overlay {

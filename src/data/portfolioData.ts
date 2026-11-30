@@ -234,7 +234,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'Open Web App',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quadralyst.taskin',
       playStoreLabel: 'Google Play',
-      imageUrl: '/assets/images/taskin.jpg',
+      imageUrl: '/assets/images/Taskin-horizontal.png',
       isFeatured: true,
       statusNote: 'Live on Web & Play Store'
     },
@@ -247,7 +247,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       description: 'Official department website and academic research presentation platform for the Physics Department at IIT Indore.',
       url: 'https://physics.iiti.ac.in/',
       actionLabel: 'Open Department Portal',
-      imageUrl: '/assets/images/Department-of-Physics-IIT.png',
+      imageUrl: '/assets/images/IIT-Physics-hero.png',
       technologies: ['Angular', 'TypeScript', 'SCSS', 'Responsive Web'],
       isFeatured: false,
       statusNote: 'Official Live Domain (physics.iiti.ac.in)'
@@ -349,7 +349,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'Open Web App',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quadralyst.mangosteen',
       playStoreLabel: 'Google Play',
-      imageUrl: '/assets/images/mangosteen-live.jpg',
+      imageUrl: '/assets/images/Mangosteen-horizontal.png',
       technologies: ['Angular', 'Ionic', 'TypeScript', 'Firebase'],
       isFeatured: false,
       statusNote: 'Live on Web & Play Store'
