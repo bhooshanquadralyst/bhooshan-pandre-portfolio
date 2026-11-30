@@ -234,7 +234,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'Open Web App',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quadralyst.taskin',
       playStoreLabel: 'Google Play',
-      imageUrl: '/assets/images/Taskin-horizontal.png',
+      imageUrl: '/assets/images/taskin.jpg',
       isFeatured: true,
       statusNote: 'Live on Web & Play Store'
     },
@@ -349,7 +349,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'Open Web App',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quadralyst.mangosteen',
       playStoreLabel: 'Google Play',
-      imageUrl: '/assets/images/Mangosteen-horizontal.png',
+      imageUrl: '/assets/images/mangosteen-live.jpg',
       technologies: ['Angular', 'Ionic', 'TypeScript', 'Firebase'],
       isFeatured: false,
       statusNote: 'Live on Web & Play Store'

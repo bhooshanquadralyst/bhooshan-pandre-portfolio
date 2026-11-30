@@ -721,25 +721,6 @@ export function initPortfolioMotion(options: MotionOptions): MotionController {
         if (lineTween.scrollTrigger) projectParallaxTriggers.push(lineTween.scrollTrigger);
       }
 
-      const featImg = featuredCard.querySelector<HTMLImageElement>('.featured-preview-img');
-      if (featImg) {
-        const imgTween = gsap.fromTo(
-          featImg,
-          { scale: 1.12, yPercent: -5 },
-          {
-            scale: 1.12,
-            yPercent: 5,
-            ease: 'none',
-            scrollTrigger: {
-              trigger: featuredWrap,
-              start: 'top bottom',
-              end: 'bottom top',
-              scrub: true,
-            },
-          }
-        );
-        if (imgTween.scrollTrigger) projectParallaxTriggers.push(imgTween.scrollTrigger);
-      }
     }
 
     // 2. Editorial Project Cards (stationary .project-card-slot trigger + GPU-only 60fps transforms)
@@ -813,26 +794,6 @@ export function initPortfolioMotion(options: MotionOptions): MotionController {
         if (floatTween.scrollTrigger) projectParallaxTriggers.push(floatTween.scrollTrigger);
       }
 
-      // Pure GPU inner image parallax (zero filter repaints)
-      const img = card.querySelector<HTMLImageElement>('.project-preview-img');
-      if (img) {
-        const imgTween = gsap.fromTo(
-          img,
-          { scale: 1.12, yPercent: -5 },
-          {
-            scale: 1.12,
-            yPercent: 5,
-            ease: 'none',
-            scrollTrigger: {
-              trigger: slot,
-              start: 'top bottom',
-              end: 'bottom top',
-              scrub: true,
-            },
-          }
-        );
-        if (imgTween.scrollTrigger) projectParallaxTriggers.push(imgTween.scrollTrigger);
-      }
     });
   };
 

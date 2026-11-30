@@ -1020,7 +1020,7 @@ export const App: React.FC = () => {
                   className={`project-card-slot ${idx % 2 === 1 ? 'project-card--offset' : ''}`}
                   data-float={idx % 2 === 1 ? '32' : '12'}
                 >
-                  <article className="project-card">
+                  <article className={`project-card${proj.id === 'mangosteen' || proj.id === 'taskin' ? ' project-card--mobile' : ''}`}>
                     <span className="project-card-scroll-line" aria-hidden="true" />
                     {proj.imageUrl ? (
                       <div className="project-card-image-wrap">
