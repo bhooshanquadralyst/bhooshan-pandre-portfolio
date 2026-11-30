@@ -349,7 +349,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'Open Web App',
       playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quadralyst.mangosteen',
       playStoreLabel: 'Google Play',
-      imageUrl: '/assets/images/All-Facilities-mangosteen.png',
+      imageUrl: '/assets/images/mangosteen-live.jpg',
       technologies: ['Angular', 'Ionic', 'TypeScript', 'Firebase'],
       isFeatured: false,
       statusNote: 'Live on Web & Play Store'
@@ -381,6 +381,7 @@ export const PORTFOLIO_DATA: ProfileData = {
       actionLabel: 'User Portal',
       adminUrl: 'https://lv-project1.web.app/',
       adminActionLabel: 'Admin Portal',
+      imageUrl: '/assets/images/active-avenue.png',
       technologies: ['Angular', 'TypeScript', 'SCSS', 'Firebase'],
       isFeatured: false,
       statusNote: 'Live on Firebase (User & Admin Portals)'
