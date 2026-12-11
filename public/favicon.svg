@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .bg { fill: #111110; stroke: rgba(234, 230, 222, 0.22); }
+    .fg { fill: #eae6de; }
+    .accent { fill: #c2ae8e; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #eae6de; stroke: rgba(46, 45, 43, 0.22); }
+      .fg { fill: #111110; }
+    }
+  </style>
+  <rect class="bg" x="2" y="2" width="60" height="60" rx="14" stroke-width="1.5" />
+  <g transform="translate(17, 14) scale(0.15)">
+    <path
+      class="fg"
+      fill-rule="evenodd"
+      d="M40 0 H160 A40 40 0 0 1 200 40 V96 L164 120 L200 144 V200 A40 40 0 0 1 160 240 H40 A40 40 0 0 1 0 200 V40 A40 40 0 0 1 40 0 Z M76 48 H128 A12 12 0 0 1 140 60 V84 A12 12 0 0 1 128 96 H76 A12 12 0 0 1 64 84 V60 A12 12 0 0 1 76 48 Z M76 144 H128 A12 12 0 0 1 140 156 V180 A12 12 0 0 1 128 192 H76 A12 12 0 0 1 64 180 V156 A12 12 0 0 1 76 144 Z"
+    />
+  </g>
+  <circle class="accent" cx="50" cy="14" r="3" />
+</svg>

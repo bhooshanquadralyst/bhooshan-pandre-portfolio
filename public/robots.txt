@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhooshan-pandre.web.app/sitemap.xml
+
